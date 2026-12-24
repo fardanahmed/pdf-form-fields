@@ -1,0 +1,16 @@
+{
+  "customer.name": "Zoë Tomás",
+  "customer.email": "zoe@example.com",
+  "customer.address.street": "12 Mill Lane",
+  "order.number": "00417",
+  "order.date": "03/04/2027",
+  "order.total": "1,050.00",
+  "notes": "Leave it with the porter.\nRing twice.",
+  "delivery": "Express",
+  "insured": true,
+  "newsletter": false,
+  "country": "Portugal",
+  "extras": ["Gift wrap", "Extra label"],
+  "reference": "R-2281",
+  "vat": ""
+}

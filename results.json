@@ -1,0 +1,124 @@
+{
+  "filled": {
+    "pdfminer, the top answer": {
+      "right": 7,
+      "of": 14,
+      "wrong": {
+        "customer.name": "not there",
+        "customer.email": "not there",
+        "customer.address.street": "not there",
+        "order.number": "not there",
+        "order.date": "not there",
+        "order.total": "not there",
+        "delivery": "1"
+      }
+    },
+    "pypdf get_form_text_fields": {
+      "right": 9,
+      "of": 14,
+      "wrong": {
+        "delivery": "not there",
+        "insured": "not there",
+        "newsletter": "not there",
+        "country": "not there",
+        "extras": "not there"
+      }
+    },
+    "pypdf get_fields": {
+      "right": 13,
+      "of": 14,
+      "wrong": {
+        "delivery": "/1"
+      }
+    },
+    "PyMuPDF widgets": {
+      "right": 12,
+      "of": 14,
+      "wrong": {
+        "delivery": "1",
+        "extras": ""
+      }
+    },
+    "pdf-lib getFields": {
+      "right": 14,
+      "of": 14,
+      "wrong": {}
+    },
+    "pdf.js getFieldObjects": {
+      "right": 13,
+      "of": 14,
+      "wrong": {
+        "extras": "Gift wrap"
+      }
+    },
+    "pdf.js getAnnotations": {
+      "right": 14,
+      "of": 14,
+      "wrong": {}
+    }
+  },
+  "files": {
+    "filled": {
+      "kind": "fields",
+      "total, by field": {
+        "pdfminer, the top answer": "not there",
+        "pypdf get_form_text_fields": "1,050.00",
+        "pypdf get_fields": "1,050.00",
+        "PyMuPDF widgets": "1,050.00",
+        "pdf-lib getFields": "1,050.00",
+        "pdf.js getFieldObjects": "1,050.00",
+        "pdf.js getAnnotations": "1,050.00"
+      },
+      "total is in the text of the page": false,
+      "differences": []
+    },
+    "changed": {
+      "kind": "fields",
+      "total, by field": {
+        "pdfminer, the top answer": "not there",
+        "pypdf get_form_text_fields": "1,500.00",
+        "pypdf get_fields": "1,500.00",
+        "PyMuPDF widgets": "1,500.00",
+        "pdf-lib getFields": "1,500.00",
+        "pdf.js getFieldObjects": "1,500.00",
+        "pdf.js getAnnotations": "1,500.00"
+      },
+      "total is in the text of the page": false,
+      "differences": [
+        {
+          "field": "order.total",
+          "value": "1,500.00",
+          "page": "1,050.00"
+        }
+      ]
+    },
+    "flattened": {
+      "kind": "text",
+      "total, by field": {
+        "pdfminer, the top answer": "not there",
+        "pypdf get_form_text_fields": "not there",
+        "pypdf get_fields": "not there",
+        "PyMuPDF widgets": "not there",
+        "pdf-lib getFields": "not there",
+        "pdf.js getFieldObjects": "not there",
+        "pdf.js getAnnotations": "not there"
+      },
+      "total is in the text of the page": true,
+      "differences": []
+    },
+    "scanned": {
+      "kind": "picture",
+      "total, by field": {
+        "pdfminer, the top answer": "not there",
+        "pypdf get_form_text_fields": "not there",
+        "pypdf get_fields": "not there",
+        "PyMuPDF widgets": "not there",
+        "pdf-lib getFields": "not there",
+        "pdf.js getFieldObjects": "not there",
+        "pdf.js getAnnotations": "not there"
+      },
+      "total is in the text of the page": false,
+      "differences": []
+    }
+  }
+}
