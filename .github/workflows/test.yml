@@ -24,4 +24,5 @@ jobs:
       # Makes the forms again, reads them again, and compares with the results in the repository.
       - run: node make.mjs
       - run: python run.py
-      - run: git diff --exit-code results.json
+      - run: python join.py
+      - run: git diff --exit-code results.json joined.json

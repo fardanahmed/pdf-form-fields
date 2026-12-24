@@ -1,0 +1,204 @@
+{
+  "pypdf append": {
+    "pdf_lib": {
+      "in the list": 2,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": [
+        "applicant"
+      ]
+    },
+    "pymupdf": {
+      "in the list": 2,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": [
+        "applicant"
+      ]
+    },
+    "reportlab": {
+      "in the list": 2,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": [
+        "applicant"
+      ]
+    }
+  },
+  "pypdf add_page": {
+    "pdf_lib": {
+      "in the list": 0,
+      "in the boxes": 0,
+      "to be seen": 0,
+      "names": []
+    },
+    "pymupdf": {
+      "in the list": 0,
+      "in the boxes": 0,
+      "to be seen": 0,
+      "names": []
+    },
+    "reportlab": {
+      "in the list": 0,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": []
+    }
+  },
+  "pypdf add_form_topname, append": {
+    "pdf_lib": {
+      "in the list": 6,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": [
+        "form1.applicant",
+        "form2.applicant",
+        "form3.applicant"
+      ]
+    },
+    "pymupdf": {
+      "in the list": 6,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": [
+        "form1.applicant",
+        "form2.applicant",
+        "form3.applicant"
+      ]
+    },
+    "reportlab": {
+      "in the list": 6,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": [
+        "form1.applicant",
+        "form2.applicant",
+        "form3.applicant"
+      ]
+    }
+  },
+  "PyMuPDF insert_pdf": {
+    "pdf_lib": {
+      "in the list": 6,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": [
+        "applicant",
+        "applicant [26]",
+        "applicant [43]"
+      ]
+    },
+    "pymupdf": {
+      "in the list": 6,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": [
+        "applicant",
+        "applicant [27]",
+        "applicant [44]"
+      ]
+    },
+    "reportlab": {
+      "in the list": 6,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": [
+        "applicant",
+        "applicant [29]",
+        "applicant [47]"
+      ]
+    }
+  },
+  "pikepdf pages.extend": {
+    "pdf_lib": {
+      "in the list": 0,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": []
+    },
+    "pymupdf": {
+      "in the list": 0,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": []
+    },
+    "reportlab": {
+      "in the list": 0,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": []
+    }
+  },
+  "pikepdf add_pages_from": {
+    "pdf_lib": {
+      "in the list": 6,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": [
+        "applicant",
+        "applicant+1",
+        "applicant+2"
+      ]
+    },
+    "pymupdf": {
+      "in the list": 6,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": [
+        "applicant",
+        "applicant+1",
+        "applicant+2"
+      ]
+    },
+    "reportlab": {
+      "in the list": 6,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": [
+        "applicant",
+        "applicant+1",
+        "applicant+2"
+      ]
+    }
+  },
+  "PDFium import_pages": {
+    "pdf_lib": {
+      "in the list": 0,
+      "in the boxes": 0,
+      "to be seen": 0,
+      "names": []
+    },
+    "pymupdf": {
+      "in the list": 0,
+      "in the boxes": 0,
+      "to be seen": 0,
+      "names": []
+    },
+    "reportlab": {
+      "in the list": 0,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": []
+    }
+  },
+  "pdf-lib copyPages": {
+    "pdf_lib": {
+      "in the list": 0,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": []
+    },
+    "pymupdf": {
+      "in the list": 0,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": []
+    },
+    "reportlab": {
+      "in the list": 0,
+      "in the boxes": 6,
+      "to be seen": 6,
+      "names": []
+    }
+  }
+}
