@@ -37,6 +37,25 @@ order.total: the field says '1,500.00', the page shows '1,050.00'
 
 It also reports text that does not fit into its box, because the page does not show all of it.
 
+## Three filled forms joined into one PDF
+
+Six written answers go in, two from each form. How many are left depends on the way you join them. The forms were made with three programs (pdf-lib, PyMuPDF, ReportLab), and each file was read with pypdf `get_fields`.
+
+| Way | Answers in the form's own list | On the pages |
+|---|---|---|
+| pypdf `add_form_topname`, then `append` | 6 of 6, as `form1.applicant` | right |
+| PyMuPDF `insert_pdf` | 6 of 6, as `applicant [26]` | right |
+| pikepdf `add_pages_from` | 6 of 6, as `applicant+1` | right |
+| pypdf `append` | 2 of 6, only the last form | right |
+| pikepdf `pages.extend` | none, and it warns | right |
+| pdf-lib `copyPages` | none | right |
+| pypdf `add_page` | none | empty with forms from pdf-lib and PyMuPDF, right with ReportLab |
+| PDFium `import_pages` | none | the same as `add_page` |
+
+Six of the eight files look right in Chromium whatever program made the forms. In three of those six, a program that reads the list finds two answers or none. Where the pages are right the answers are still in the boxes, so PyMuPDF `widgets()` gets all six back, page by page.
+
+Two fields with one name are one field in a PDF. That is why `append` needs `add_form_topname` first.
+
 ## Run it
 
 ```
@@ -46,12 +65,14 @@ node make.mjs      # makes the forms
 python run.py      # reads them, writes results.json
 python run.py another-form.pdf
 python check.py another-form.pdf
+python join.py     # joins three forms in eight ways, writes joined.json
 ```
 
 ## Limits
 
 - One made-up form and one real one. Forms from other programs can hold surprises that are not here.
 - No forms that live only in XFA (made with Adobe LiveCycle, shown as "Please wait" in many programs), no signatures, no passwords.
+- Joined forms: three small ones with the same fields. Not tested: Acrobat, pdftk, qpdf on its own, and forms with different fields.
 - `check.py` compares text fields and drop-down lists, not ticks and choices.
 
 AI tools helped me write the code and this text. The code is under the MIT License.

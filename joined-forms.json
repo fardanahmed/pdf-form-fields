@@ -1,0 +1,5 @@
+[
+  { "applicant": "Kumasi Reading Club", "amount": "900.00", "first_time": true },
+  { "applicant": "Porto Repair Workshop", "amount": "2,400.00", "first_time": false },
+  { "applicant": "Cusco Seed Library", "amount": "750.00", "first_time": true }
+]
