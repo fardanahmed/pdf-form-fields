@@ -41,20 +41,20 @@ It also reports text that does not fit into its box, because the page does not s
 
 Six written answers go in, two from each form. How many are left depends on the way you join them. The forms were made with three programs (pdf-lib, PyMuPDF, ReportLab), and each file was read with pypdf `get_fields`.
 
-| Way | Answers in the form's own list | On the pages |
+| Way | Answers that `get_fields` finds | On the pages |
 |---|---|---|
 | pypdf `add_form_topname`, then `append` | 6 of 6, as `form1.applicant` | right |
 | PyMuPDF `insert_pdf` | 6 of 6, as `applicant [26]` | right |
 | pikepdf `add_pages_from` | 6 of 6, as `applicant+1` | right |
-| pypdf `append` | 2 of 6, only the last form | right |
+| pypdf `append` | 2 of 6, those of the last form | right |
 | pikepdf `pages.extend` | none, and it warns | right |
 | pdf-lib `copyPages` | none | right |
 | pypdf `add_page` | none | empty with forms from pdf-lib and PyMuPDF, right with ReportLab |
 | PDFium `import_pages` | none | the same as `add_page` |
 
-Six of the eight files look right in Chromium whatever program made the forms. In three of those six, a program that reads the list finds two answers or none. Where the pages are right the answers are still in the boxes, so PyMuPDF `widgets()` gets all six back, page by page.
+Six of the eight files look right in Chromium whatever program made the forms. In three of those six, a program that reads the fields by name finds two answers or none. Where the pages are right the answers are still in the boxes, so PyMuPDF `widgets()` gets all six back, page by page.
 
-Two fields with one name are one field in a PDF. That is why `append` needs `add_form_topname` first.
+After `append` the file has a list with all nine fields, but each name is in it three times. In a PDF the same name means the same field, and `get_fields` gives one value for a name: the last one. `add_form_topname` puts a different name in front of each form first. After the four ways that find nothing, the file has no list of fields at all.
 
 ## Run it
 
