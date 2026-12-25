@@ -25,4 +25,6 @@ jobs:
       - run: node make.mjs
       - run: python run.py
       - run: python join.py
-      - run: git diff --exit-code results.json joined.json
+      - run: node empty.mjs
+      - run: python fill.py
+      - run: git diff --exit-code results.json joined.json filled.json

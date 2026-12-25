@@ -1,0 +1,525 @@
+{
+ "reportlab": {
+  "pdfrw": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "delivery",
+    "insured"
+   ]
+  },
+  "pdfrw, NeedAppearances": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ]
+  },
+  "fillpdf": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ]
+  },
+  "pypdf": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ]
+  },
+  "PyMuPDF": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ]
+  },
+  "PyPDFForm": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "country",
+    "delivery",
+    "insured"
+   ]
+  },
+  "pikepdf": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ]
+  },
+  "pdf-lib": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ]
+  }
+ },
+ "pdf-lib": {
+  "pdfrw": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "delivery",
+    "insured"
+   ]
+  },
+  "pdfrw, NeedAppearances": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ]
+  },
+  "fillpdf": {
+   "saved": [],
+   "chrome": [
+    "country",
+    "delivery"
+   ],
+   "mupdf": [
+    "country"
+   ],
+   "pdfjs": [
+    "country"
+   ]
+  },
+  "pypdf": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ]
+  },
+  "PyMuPDF": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ]
+  },
+  "PyPDFForm": {
+   "error": "InvalidInputTypeError: Radio field 'insured' value must be an integer, not bool."
+  },
+  "pikepdf": {
+   "error": "AttributeError: /AP"
+  },
+  "pdf-lib": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ]
+  }
+ }
+}
