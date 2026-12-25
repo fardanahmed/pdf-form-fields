@@ -1,4 +1,5 @@
 import sys
+from pathlib import Path
 
 import pypdfium2
 import pypdfium2.raw as raw
@@ -15,5 +16,9 @@ def little_text(page):
 
 
 if __name__ == '__main__':
-    for number, page in enumerate(pypdfium2.PdfDocument(sys.argv[1]), 1):
-        print(number, 'needs OCR' if no_text(page) else 'has text')
+    for path in sorted(Path(sys.argv[1]).glob('*.pdf')):
+        try:
+            for number, page in enumerate(pypdfium2.PdfDocument(path), 1):
+                print(path.name, number, 'needs OCR' if no_text(page) else 'has text')
+        except pypdfium2.PdfiumError as error:
+            print(path.name, error)
