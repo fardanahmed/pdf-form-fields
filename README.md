@@ -109,7 +109,7 @@ With pdfrw and only the value, the list still shows Pakistan. Saved is Portugal.
 
 `python fill.py "Łukasz Żółć"` tries another name. pypdf and PyMuPDF show it right in all three readers. pdf-lib stops, because its standard font has no Ł. With `NeedAppearances` pdf.js draws wrong letters.
 
-The short way with pypdf is in [example](example): `fill_one.py` fills one form, `fill_list.py` one for each row of `people.csv`. `flatten_one.py` makes the filled form flat with pypdfium2, `flatten_pymupdf.py` does it with PyMuPDF.
+The short way with pypdf is in [example](example): `fill_one.py` fills one form, `fill_list.py` one for each row of `people.csv`. `flatten_one.py` makes the filled form flat with pypdfium2, `flatten_pymupdf.py` does it with PyMuPDF. `needs_ocr.py` says for each page of a file if it needs OCR.
 
 ## A filled form made flat
 
