@@ -28,7 +28,7 @@ jobs:
       - run: node empty.mjs
       - run: python fill.py
       - run: python flatten.py
-      - run: python fill_one.py && python fill_list.py
+      - run: python fill_one.py && python fill_list.py && python flatten_pymupdf.py && python flatten_one.py
         working-directory: example
       - run: python -c "import pypdf; assert [pypdf.PdfReader(f'example/filled-{i}.pdf').get_fields()['name']['/V'] for i in (1, 2)] == ['Zoë Tomás', 'Łukasz Żółć']"
       - run: git diff --exit-code results.json joined.json filled.json flat.json
