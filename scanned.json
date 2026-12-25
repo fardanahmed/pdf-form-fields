@@ -1,0 +1,112 @@
+{
+ "letter": {
+  "needs OCR": false,
+  "any text (PyMuPDF)": false,
+  "extract_text() is None (pdfplumber)": false,
+  "extract_text() is empty (pdfplumber)": false,
+  "font in the page (pdfminer)": false,
+  "font in the page (pypdf)": false,
+  "text covers 1 % (PyMuPDF)": false,
+  "under 100 letters and a picture (pypdfium2)": false
+ },
+ "letter-on-picture": {
+  "needs OCR": false,
+  "any text (PyMuPDF)": false,
+  "extract_text() is None (pdfplumber)": false,
+  "extract_text() is empty (pdfplumber)": false,
+  "font in the page (pdfminer)": false,
+  "font in the page (pypdf)": false,
+  "text covers 1 % (PyMuPDF)": false,
+  "under 100 letters and a picture (pypdfium2)": false
+ },
+ "one-line": {
+  "needs OCR": false,
+  "any text (PyMuPDF)": false,
+  "extract_text() is None (pdfplumber)": false,
+  "extract_text() is empty (pdfplumber)": false,
+  "font in the page (pdfminer)": false,
+  "font in the page (pypdf)": false,
+  "text covers 1 % (PyMuPDF)": true,
+  "under 100 letters and a picture (pypdfium2)": false
+ },
+ "scan-after-ocr": {
+  "needs OCR": false,
+  "any text (PyMuPDF)": false,
+  "extract_text() is None (pdfplumber)": false,
+  "extract_text() is empty (pdfplumber)": false,
+  "font in the page (pdfminer)": false,
+  "font in the page (pypdf)": false,
+  "text covers 1 % (PyMuPDF)": false,
+  "under 100 letters and a picture (pypdfium2)": false
+ },
+ "blank": {
+  "needs OCR": false,
+  "any text (PyMuPDF)": true,
+  "extract_text() is None (pdfplumber)": false,
+  "extract_text() is empty (pdfplumber)": true,
+  "font in the page (pdfminer)": true,
+  "font in the page (pypdf)": true,
+  "text covers 1 % (PyMuPDF)": true,
+  "under 100 letters and a picture (pypdfium2)": true
+ },
+ "scan": {
+  "needs OCR": true,
+  "any text (PyMuPDF)": true,
+  "extract_text() is None (pdfplumber)": false,
+  "extract_text() is empty (pdfplumber)": true,
+  "font in the page (pdfminer)": true,
+  "font in the page (pypdf)": true,
+  "text covers 1 % (PyMuPDF)": true,
+  "under 100 letters and a picture (pypdfium2)": true
+ },
+ "scan-in-strips": {
+  "needs OCR": true,
+  "any text (PyMuPDF)": true,
+  "extract_text() is None (pdfplumber)": false,
+  "extract_text() is empty (pdfplumber)": true,
+  "font in the page (pdfminer)": true,
+  "font in the page (pypdf)": true,
+  "text covers 1 % (PyMuPDF)": true,
+  "under 100 letters and a picture (pypdfium2)": true
+ },
+ "scan-with-stamp": {
+  "needs OCR": true,
+  "any text (PyMuPDF)": false,
+  "extract_text() is None (pdfplumber)": false,
+  "extract_text() is empty (pdfplumber)": false,
+  "font in the page (pdfminer)": false,
+  "font in the page (pypdf)": false,
+  "text covers 1 % (PyMuPDF)": true,
+  "under 100 letters and a picture (pypdfium2)": true
+ },
+ "scan-with-unused-font": {
+  "needs OCR": true,
+  "any text (PyMuPDF)": true,
+  "extract_text() is None (pdfplumber)": false,
+  "extract_text() is empty (pdfplumber)": true,
+  "font in the page (pdfminer)": false,
+  "font in the page (pypdf)": false,
+  "text covers 1 % (PyMuPDF)": true,
+  "under 100 letters and a picture (pypdfium2)": true
+ },
+ "text-as-shapes": {
+  "needs OCR": true,
+  "any text (PyMuPDF)": true,
+  "extract_text() is None (pdfplumber)": false,
+  "extract_text() is empty (pdfplumber)": true,
+  "font in the page (pdfminer)": true,
+  "font in the page (pypdf)": true,
+  "text covers 1 % (PyMuPDF)": true,
+  "under 100 letters and a picture (pypdfium2)": true
+ },
+ "letter-without-key": {
+  "needs OCR": true,
+  "any text (PyMuPDF)": false,
+  "extract_text() is None (pdfplumber)": false,
+  "extract_text() is empty (pdfplumber)": false,
+  "font in the page (pdfminer)": false,
+  "font in the page (pypdf)": false,
+  "text covers 1 % (PyMuPDF)": false,
+  "under 100 letters and a picture (pypdfium2)": false
+ }
+}
