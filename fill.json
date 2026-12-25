@@ -1,0 +1,23 @@
+{
+  "values": {
+    "name": "Zoë Tomás",
+    "order_number": "00417",
+    "date": "03/04/2027",
+    "total": "1,050.00",
+    "notes": "Leave it with the porter.\nRing twice.",
+    "country": "Portugal",
+    "delivery": "Express",
+    "insured": true
+  },
+  "options": { "country": ["Pakistan", "Portugal", "Poland"], "delivery": ["Standard", "Express", "Pickup"] },
+  "boxes": {
+    "name": [200, 740, 300, 20],
+    "order_number": [200, 706, 300, 20],
+    "date": [200, 672, 300, 20],
+    "total": [200, 638, 300, 20],
+    "notes": [200, 574, 300, 50],
+    "country": [200, 540, 300, 20],
+    "delivery": [200, 508, 14, 14],
+    "insured": [200, 474, 14, 14]
+  }
+}
