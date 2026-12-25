@@ -16,7 +16,11 @@ import to_table
 
 OFFICE = shutil.which('soffice') or os.environ.get('SOFFICE', 'C:/Program Files/LibreOffice/program/soffice.com')
 CSV = 'Text - txt - csv (StarCalc):44,34,76,1,'
-US, UK = 1033, 2057
+US, UK = ('en-US', 1033), ('en-GB', 2057)
+PLACE = '''<?xml version="1.0" encoding="UTF-8"?>
+<oor:items xmlns:oor="http://openoffice.org/2001/registry">
+<item oor:path="/org.openoffice.Setup/L10N"><prop oor:name="ooSetupSystemLocale"><value>%s</value></prop></item>
+</oor:items>'''
 
 # pdf-lib can't write a password, so the locked copy is made here.
 locked = PdfWriter(clone_from='folder/form-3.pdf')
@@ -29,10 +33,13 @@ typed = [[row[name] for name in names] for _, row in rows]
 work = Path(tempfile.mkdtemp())
 
 
-def shown(file, options=''):
-    """What stands in the cells when LibreOffice has opened the file."""
+def shown(file, options='', place=US):
+    """What stands in the cells when LibreOffice, set to that place, has opened the file."""
+    profile = work / f'profile-{file.stem}'
+    (profile / 'user').mkdir(parents=True)
+    (profile / 'user' / 'registrymodifications.xcu').write_text(PLACE % place[0], 'utf-8')
     out = work / f'{file.stem}-shown'
-    subprocess.run([OFFICE, f'-env:UserInstallation={(work / f"profile-{file.stem}").as_uri()}', '--headless',
+    subprocess.run([OFFICE, f'-env:UserInstallation={profile.as_uri()}', '--headless',
                     '--convert-to', f'csv:{CSV},0,false,true,false', *([f'--infilter={options}'] if options else []),
                     '--outdir', str(out), str(file)], check=True, capture_output=True, timeout=90)
     with open(out / f'{file.stem}.csv', encoding='utf-8-sig', newline='') as f:
@@ -73,10 +80,10 @@ def ours():
 
 
 WAYS = {
-    'CSV, opened': lambda: shown(plain_csv('csv'), f'{CSV},{US},false,false'),
-    'CSV, opened, dates on, English (USA)': lambda: shown(plain_csv('csv-us'), f'{CSV},{US},false,true'),
-    'CSV, opened, dates on, English (UK)': lambda: shown(plain_csv('csv-uk'), f'{CSV},{UK},false,true'),
-    'CSV, every column set to Text': lambda: shown(plain_csv('csv-text'), CSV + '/'.join(f'{i}/2' for i in range(1, len(names) + 1)) + f',{US},false,false'),
+    'CSV, opened': lambda: shown(plain_csv('csv'), f'{CSV},{US[1]},false,false'),
+    'CSV, opened, dates on, English (USA)': lambda: shown(plain_csv('csv-us'), f'{CSV},{US[1]},false,true'),
+    'CSV, opened, dates on, English (UK)': lambda: shown(plain_csv('csv-uk'), f'{CSV},{UK[1]},false,true', UK),
+    'CSV, every column set to Text': lambda: shown(plain_csv('csv-text'), CSV + '/'.join(f'{i}/2' for i in range(1, len(names) + 1)) + f',{US[1]},false,false'),
     'pandas read_csv, then to_excel': lambda: shown(through_pandas()),
     'pandas DataFrame, to_excel': lambda: shown(frame()),
     'openpyxl append': lambda: shown(appended()),

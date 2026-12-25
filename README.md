@@ -74,14 +74,14 @@ Reading them is half of the work. A spreadsheet changes what it thinks is a numb
 |---|---|
 | CSV, opened | 19 of 53 |
 | CSV, opened with "Detect special numbers", English (USA) | 21 of 53 |
-| the same, English (UK) | 30 of 53 |
+| the same, English (UK) | 27 of 53 |
 | CSV, every column set to Text while importing | 0 |
 | pandas `read_csv`, then `to_excel` | 12 of 53 |
 | pandas `DataFrame`, then `to_excel` | 1 of 53 |
 | openpyxl `append` | 1 of 53 |
 | `to_table.py` | 0 |
 
-`00417` becomes 417, room `2E5` becomes 200000, a card number loses its last digits, and children aged `3-5` become a day in March. The one that goes wrong with openpyxl is the answer `=see letter`, which turns into a formula. All changes are in `table.json`.
+`00417` becomes 417, room `2E5` becomes 200000, a card number loses its last digits, and with English (UK) children aged `3-5` become the 3rd of May. Two of the 19, three of the 21 and five of the 27 are harmless: the same amount or date written differently, as in 1,050.00 and 1050. The one that goes wrong with openpyxl is the answer `=see letter`, which turns into a formula. All changes are in `table.json`.
 
 `to_table.py` also gives back all 14 answers of the order form above, "Express" included, because it looks up the words of a choice.
 
