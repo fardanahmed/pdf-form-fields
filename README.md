@@ -111,6 +111,23 @@ With pdfrw and only the value, the list still shows Pakistan. Saved is Portugal.
 
 The short way with pypdf is in [example](example): `fill_one.py` fills one form, `fill_list.py` one for each row of `people.csv`.
 
+## A filled form made flat
+
+Flat means the answers are part of the page and nobody can type into a box any more. Each form is filled in four ways and made flat in eight. The numbers say how many of the eight answers are left on the page. They were the same in PDFium, MuPDF and pdf.js, and for the form made with reportlab and the one made with pdf-lib.
+
+| Way | Filled with pypdf | Filled with pdf-lib | pdfrw, only the value | pdfrw, with `NeedAppearances` |
+|---|---|---|---|---|
+| PyMuPDF, `bake()` | 8 | 8 | 2 | 2 |
+| pypdfium2, `page.flatten()` | 8 | 8 | 2 | 8 |
+| pikepdf, `flatten_annotations()` | not flat | 8 | 2 | not flat |
+| pikepdf, `NeedAppearances` switched off first | 8 | 8 | 2 | 2 |
+| pikepdf, `generate_appearance_streams()` first | loses the choice, on one form also the name | 8 | 2 | loses the name on one form |
+| pdf-lib, `form.flatten()` | loses the choice, on one form also the tick | 8 | 2 | 2 |
+| pypdf, `flatten=True` and `remove_annotations` | loses the choice | loses the choice | loses the choice | loses the choice |
+| fillpdf, `flatten_pdf` | not flat | not flat | not flat | not flat |
+
+"Loses the choice" means that all three circles are empty. pypdf gives the pictures of the three circles the same name, so the page gets the first one three times. pypdf also saves the value of a tick as text and not as a name, and pdf-lib and pikepdf do not find the picture that belongs to it. fillpdf marks the boxes as read-only and leaves them in the file.
+
 ## Run it
 
 ```
@@ -126,6 +143,7 @@ python to_table.py folder answers.xlsx
 python measure_table.py     # needs LibreOffice, writes table.json
 node empty.mjs              # makes the empty form
 python fill.py              # fills it in nine ways, writes filled.json and pictures
+python flatten.py           # makes filled forms flat in eight ways, writes flat.json and pictures
 ```
 
 ## Limits
