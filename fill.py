@@ -12,7 +12,7 @@ import pypdf
 import pypdfium2
 from fillpdf import fillpdfs
 from PIL import Image
-from pikepdf.form import DefaultAppearanceStreamGenerator, Form
+from pikepdf.form import ExtendedAppearanceStreamGenerator, Form
 from PyPDFForm import PdfWrapper
 from reportlab.pdfgen.canvas import Canvas
 
@@ -83,13 +83,15 @@ def with_pymupdf(form, path):
     pdf.save(path)
 
 
-def with_pypdfform(form, path):
-    PdfWrapper(form).fill({**VALUES, 'delivery': number}).write(path)
+def with_pypdfform(form, path, ask=False):
+    pdf = PdfWrapper(form, need_appearances=ask)
+    insured = True if 'boolean' in pdf.schema['properties']['insured']['type'] else 0  # It takes the tick box of pdf-lib for a choice.
+    pdf.fill({**VALUES, 'delivery': number, 'insured': insured}).write(path)
 
 
 def with_pikepdf(form, path):
     with pikepdf.open(form) as pdf:
-        fields = Form(pdf, DefaultAppearanceStreamGenerator)
+        fields = Form(pdf, ExtendedAppearanceStreamGenerator)
         for name, value in VALUES.items():
             if name == 'delivery':
                 fields[name].selected = fields[name].options[number]
@@ -129,6 +131,7 @@ WAYS = {
     'pypdf': with_pypdf,
     'PyMuPDF': with_pymupdf,
     'PyPDFForm': with_pypdfform,
+    'PyPDFForm, need_appearances': lambda form, path: with_pypdfform(form, path, ask=True),
     'pikepdf': with_pikepdf,
     'pdf-lib': with_pdf_lib,
 }

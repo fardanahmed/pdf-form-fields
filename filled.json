@@ -224,6 +224,48 @@
     "insured"
    ]
   },
+  "PyPDFForm, need_appearances": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ]
+  },
   "pikepdf": {
    "saved": [
     "name",
@@ -474,10 +516,86 @@
    ]
   },
   "PyPDFForm": {
-   "error": "InvalidInputTypeError: Radio field 'insured' value must be an integer, not bool."
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "country",
+    "delivery",
+    "insured"
+   ]
+  },
+  "PyPDFForm, need_appearances": {
+   "saved": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "chrome": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "mupdf": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ],
+   "pdfjs": [
+    "name",
+    "order_number",
+    "date",
+    "total",
+    "notes",
+    "country",
+    "delivery",
+    "insured"
+   ]
   },
   "pikepdf": {
-   "error": "AttributeError: /AP"
+   "error": "AttributeError: 'NoneType' object has no attribute 'get'"
   },
   "pdf-lib": {
    "saved": [
