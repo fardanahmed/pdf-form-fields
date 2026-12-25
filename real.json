@@ -1,0 +1,1750 @@
+{
+ "from": {
+  "sample-files": "https://github.com/py-pdf/sample-files/tree/ef81aaf7595f8662f063375a9cd5cb6671ffb295",
+  "OCRmyPDF": "https://github.com/ocrmypdf/OCRmyPDF/tree/eb6beca35bc26b33c7c4f0aaea08f57e41031c64",
+  "pdfplumber": "https://github.com/jsvine/pdfplumber/tree/af4c1b149d736e876197c345a6b0378d17b3d189"
+ },
+ "labels": "Page 1 of each file. A language model looked at the picture of the page and at the first 240 signs of its text, without seeing the answers of the checks. 15 doubtful ones were looked at a second time, also with the help of a model. text: the words can be read out. ocr: they can not, or only a small part. none: no words on the page. half: a mix.",
+ "files": {
+  "OCRmyPDF/tests/resources/2400dpi.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/3small.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/acroform.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/aspect.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/blank.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/c03-29.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/cardinal.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/ccitt.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/cmyk.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/docinfo_latin1_key.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/enormous.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/epson.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/explicit-dest-repro.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "OCRmyPDF/tests/resources/formxobject.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/francais.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/graph.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/graph_ocred.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "OCRmyPDF/tests/resources/hugemono.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/jbig2.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/jbig2_baddevicen.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/kcs.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/lichtenstein.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/link.pdf": {
+   "label": "half",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/linn.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/livecycle.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/masks.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/meta.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/missing_docinfo.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "OCRmyPDF/tests/resources/multipage.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/negzero.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/no_contents.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/overlay.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "OCRmyPDF/tests/resources/palette.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/poster.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/rotated_skew.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/skew.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/tagged.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "OCRmyPDF/tests/resources/toc.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/trivial.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "OCRmyPDF/tests/resources/truetype_font_nomapping.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "OCRmyPDF/tests/resources/type3_font_nomapping.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "OCRmyPDF/tests/resources/vector.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "sample-files/001-trivial/minimal-document.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/002-trivial-libre-office-writer/002-trivial-libre-office-writer.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/003-pdflatex-image/pdflatex-image.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/004-pdflatex-4-pages/pdflatex-4-pages.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/006-pdflatex-outline/pdflatex-outline.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/007-imagemagick-images/imagemagick-ASCII85Decode.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "sample-files/007-imagemagick-images/imagemagick-CCITTFaxDecode.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "sample-files/007-imagemagick-images/imagemagick-images.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "sample-files/007-imagemagick-images/imagemagick-lzw.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "sample-files/008-reportlab-inline-image/inline-image.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "sample-files/009-pdflatex-geotopo/GeoTopo-komprimiert.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/009-pdflatex-geotopo/GeoTopo.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/010-pdflatex-forms/pdflatex-forms.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/011-google-doc-document/google-doc-document.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/012-libreoffice-form/libreoffice-form.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/013-reportlab-overlay/reportlab-overlay.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/014-outlines/mistitled_outlines_example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/015-arabic/habibi-oneline-cmap.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/015-arabic/habibi-rotated.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/015-arabic/habibi.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/016-libre-office-link/libre-office-link.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/018-base64-image/base64image.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "sample-files/019-grayscale-image/grayscale-image.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "sample-files/020-xmp/output_with_metadata_pymupdf.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/021-pdfa/crazyones-pdfa.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/022-pdfkit/pdfkit.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/023-cmyk-image/cmyk-image.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": "IndexError",
+    "extract_text() is empty (pdfplumber)": "IndexError",
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "sample-files/024-annotations/annotated_pdf.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/025-attachment/with-attachment.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/026-latex-multicolumn/multicolumn.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/027-cropped-rotated-scaled/cropped-rotated-scaled.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "sample-files/028-image-references-deduplication/wrong-references.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "sample-files/029-optional-content-groups/ocg_map_test.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/030-tagged-pdf/tagged.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/031-png-predictors/png-predictors.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/032-png-predictors-low-bit-depth/png-predictors-low-bit-depth.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "sample-files/033-brotli-predictors/brotli-predictors.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "sample-files/034-javascript-clock/javascript-clock.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "sample-files/035-text-field-appearances/text-field-appearances.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/examples/pdfs/ag-energy-round-up-2017-02-24.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/examples/pdfs/background-checks.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/examples/pdfs/ca-warn-report.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/examples/pdfs/san-jose-pd-firearm-sample.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/150109DSP-Milw-505-90D.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/2023-06-20-PV.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/annotations-rotated-180.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/annotations-rotated-270.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/annotations-rotated-90.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/annotations-unicode-issues.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/annotations.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/chelsea_pdta.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "pdfplumber/tests/pdfs/cupertino_usd_4-6-16.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/extra-attrs-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/federal-register-2020-17221.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/figure_structure.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/hello_structure.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/image_structure.pdf": {
+   "label": "half",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-1054-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-1114-dedupe-chars.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-1147-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-1181.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-1279-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-13-151201DSP-Fond-581-90D.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-140-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-192-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-203-decimalize.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-297-example.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": true,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": true,
+    "font in the page (pdfminer)": true,
+    "font in the page (pypdf)": true,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-316-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-33-lorem-ipsum.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-336-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-461-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-463-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-466-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-53-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-598-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-67-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-71-duplicate-chars-2.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-71-duplicate-chars.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-842-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-848.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-90-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-905.pdf": {
+   "label": "none",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-912.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-982-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/issue-987-test.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/la-precinct-bulletin-2014-p1.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/line-char-render-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/malformed-from-issue-932.pdf": {
+   "label": "ocr",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": true
+   }
+  },
+  "pdfplumber/tests/pdfs/mcid_example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/nics-background-checks-2015-11-rotated.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/nics-background-checks-2015-11.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/page-boxes-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/pdf_structure.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/pdffill-demo.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/pr-136-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/pr-138-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/pr-88-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/scotus-transcript-p1.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/senate-expenditures.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/table-curves-example.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/test-punkt.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": true,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/WARN-Report-for-7-1-2015-to-03-25-2016.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  },
+  "pdfplumber/tests/pdfs/word365_structure.pdf": {
+   "label": "text",
+   "answers": {
+    "any text (PyMuPDF)": false,
+    "extract_text() is None (pdfplumber)": false,
+    "extract_text() is empty (pdfplumber)": false,
+    "font in the page (pdfminer)": false,
+    "font in the page (pypdf)": false,
+    "text covers 1 % (PyMuPDF)": false,
+    "under 100 letters and a picture (pypdfium2)": false
+   }
+  }
+ }
+}

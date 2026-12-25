@@ -126,7 +126,23 @@ Flat means the answers are part of the page and nobody can type into a box any m
 | pypdf, `flatten=True` and `remove_annotations` | loses the choice | loses the choice | loses the choice | loses the choice |
 | fillpdf, `flatten_pdf` | not flat | not flat | not flat | not flat |
 
-"Loses the choice" means that all three circles are empty. pypdf gives the pictures of the three circles the same name, so the page gets the first one three times. pypdf also saves the value of a tick as text and not as a name, and pdf-lib and pikepdf do not find the picture that belongs to it. fillpdf marks the boxes as read-only and leaves them in the file.
+"Loses the choice" means that all three circles are empty. pypdf gives the pictures of the three circles the same name, so the page gets the first one three times. pypdf also saves the value of a tick as text and not as a name, and pdf-lib and pikepdf do not find the picture that belongs to it. fillpdf marks the boxes as read-only and leaves them in the file. Its `as_images=True` turns the pages into pictures. That needs Poppler and is not tested here.
+
+## Does a page need OCR?
+
+Before a program can read a PDF it has to know if the words are in the file at all. `scanned.py` makes eleven kinds of pages and asks seven checks that people advise. `scanned_real.py` counts the same checks on page 1 of 145 real files, the public test files of [py-pdf/sample-files](https://github.com/py-pdf/sample-files), [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) and [pdfplumber](https://github.com/jsvine/pdfplumber). 31 of them need OCR, 96 have their text, and 18 have no words or are half and half.
+
+| Check: the page needs OCR if | Scans not noticed, of 31 | Text taken for a scan, of 96 |
+|---|---|---|
+| there is no text at all (PyMuPDF, pdfplumber) | 7 | 0 |
+| `extract_text()` is `None` (pdfplumber) | 31 | 0 |
+| no font is named in the page (pdfminer, pypdf) | 7 | 2 |
+| text covers less than 1 % of the page (PyMuPDF) | 3 | 21 |
+| there are under 100 letters and a picture (pypdfium2) | 3 | 8 |
+
+pdfplumber 0.11 gives an empty string for a page without text and never `None`.
+
+The labels in `real.json` come from a language model that looked at each page and did not see the answers of the checks. The files are not copied here, `real.json` names them. I tuned the last check on the first two sources, so its numbers there flatter it.
 
 ## Run it
 
@@ -144,6 +160,8 @@ python measure_table.py     # needs LibreOffice, writes table.json
 node empty.mjs              # makes the empty form
 python fill.py              # fills it in nine ways, writes filled.json and pictures
 python flatten.py           # makes filled forms flat in eight ways, writes flat.json and pictures
+python scanned.py           # makes eleven pages, asks seven checks if they need OCR, writes scanned.json
+python scanned_real.py      # counts the same checks on real files, from real.json
 ```
 
 ## Limits
