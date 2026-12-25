@@ -1,9 +1,12 @@
+fillpdf==0.7.3
 openpyxl==3.1.5
 pandas==3.0.1
 pdfminer.six==20260107
 pdfplumber==0.11.11
+pdfrw2==0.5.0
 pikepdf==10.19.0
 pymupdf==2.3
 pypdf==7.4.2
+PyPDFForm==7.3.0
 pypdfium2==5.16.0
 reportlab==5.2.0

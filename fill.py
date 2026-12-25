@@ -24,7 +24,7 @@ number = OPTIONS['delivery'].index(VALUES['delivery'])
 
 
 def empty_form(path):
-    pdf = Canvas(path, pagesize=(595, 842))
+    pdf = Canvas(path, pagesize=(595, 842), invariant=1)
     pdf.setFont('Helvetica', 10)
     for name, (x, y, width, height) in BOXES.items():
         pdf.drawString(50, y + 5, name)

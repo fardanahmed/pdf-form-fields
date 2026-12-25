@@ -87,6 +87,25 @@ Reading them is half of the work. A spreadsheet changes what it thinks is a numb
 
 A script that stops at the damaged file, or leaves it out without a word, is worse than the retyping it replaces.
 
+## An empty form filled by a program
+
+The other direction: seven libraries fill an empty form with eight answers, and three PDF readers show what a person gets to see. The form exists twice, made with reportlab and with pdf-lib. PDFium is the reader in Chrome, pdf.js the one in Firefox. A cell says how many of the eight answers are on the page.
+
+| Way | Saved | Form made with reportlab: PDFium, MuPDF, pdf.js | Form made with pdf-lib: PDFium, MuPDF, pdf.js |
+|---|---|---|---|
+| pdfrw, only the value | 8 | 2, 2, 2 | 2, 2, 2 |
+| pdfrw, with `NeedAppearances` | 8 | 8, 8, 8 | 8, 8, 8 |
+| fillpdf | 8, and 0 in the pdf-lib form, without an error | 8, 3, 8 | nothing saved |
+| pypdf | 8 | 8, 8, 8 | 8, 8, 8 |
+| PyMuPDF | 8 | 8, 8, 8 | 8, 8, 8 |
+| PyPDFForm | 8 | 8, 8, 3 | stops at the tick box |
+| pikepdf, `DefaultAppearanceStreamGenerator` | 8 | 8, 8, 8, but "Zo? Tom?s" for Zoë Tomás | stops at the tick box |
+| pdf-lib | 8 | 8, 8, 8 | 8, 8, 8 |
+
+With pdfrw and only the value, the list still shows Pakistan. Saved is Portugal.
+
+`python fill.py "Łukasz Żółć"` tries another name. pypdf and PyMuPDF show it right in all three readers. pdf-lib stops, because its standard font has no Ł. With `NeedAppearances` pdf.js draws wrong letters.
+
 ## Run it
 
 ```
@@ -100,6 +119,8 @@ python join.py     # joins three forms in eight ways, writes joined.json
 node make-folder.mjs        # makes the folder of forms
 python to_table.py folder answers.xlsx
 python measure_table.py     # needs LibreOffice, writes table.json
+node empty.mjs              # makes the empty form
+python fill.py              # fills it in eight ways, writes filled.json and pictures
 ```
 
 ## Limits
@@ -107,6 +128,7 @@ python measure_table.py     # needs LibreOffice, writes table.json
 - One made-up form and one real one. Forms from other programs can hold surprises that are not here.
 - No forms that live only in XFA (made with Adobe LiveCycle, shown as "Please wait" in many programs), no signatures, no passwords.
 - Joined forms: three small ones with the same fields. Not tested: Acrobat, pdftk, qpdf on its own, and forms with different fields.
+- Filled forms: Acrobat and Preview on a Mac are not tested. A cell counts an answer as shown when its box looks different from before. If it is the right text, I looked at the pictures.
 - The spreadsheets were opened in LibreOffice, not in Excel. How many answers change depends on what people type: these were picked because spreadsheets are known to change them.
 - `check.py` compares text fields and drop-down lists, not ticks and choices.
 
