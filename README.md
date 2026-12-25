@@ -56,6 +56,37 @@ Six of the eight files look right in Chromium whatever program made the forms. I
 
 After `append` the file has a list with all nine fields, but each name is in it three times. In a PDF the same name means the same field, and `get_fields` gives one value for a name: the last one. `add_form_topname` puts a different name in front of each form first. After the four ways that find nothing, the file has no list of fields at all.
 
+## A folder of filled forms into one spreadsheet
+
+`folder/` holds nine files, as they arrive by mail: six filled forms with 53 answers, one that was printed to PDF, one damaged, one with a password.
+
+```
+$ python to_table.py folder answers.xlsx
+6 forms in answers.xlsx
+not read: form-7-printed.pdf has no fields, only a page
+not read: form-8-damaged.pdf Stream has ended unexpectedly
+not read: form-9-locked.pdf needs a password
+```
+
+Reading them is half of the work. A spreadsheet changes what it thinks is a number or a date. `measure_table.py` writes the same 53 answers in several ways, opens each file in LibreOffice 26.2 and compares what stands in the cells with what was typed:
+
+| Way | Changed |
+|---|---|
+| CSV, opened | 19 of 53 |
+| CSV, opened with "Detect special numbers", English (USA) | 21 of 53 |
+| the same, English (UK) | 30 of 53 |
+| CSV, every column set to Text while importing | 0 |
+| pandas `read_csv`, then `to_excel` | 12 of 53 |
+| pandas `DataFrame`, then `to_excel` | 1 of 53 |
+| openpyxl `append` | 1 of 53 |
+| `to_table.py` | 0 |
+
+`00417` becomes 417, room `2E5` becomes 200000, a card number loses its last digits, and children aged `3-5` become a day in March. The one that goes wrong with openpyxl is the answer `=see letter`, which turns into a formula. All changes are in `table.json`.
+
+`to_table.py` also gives back all 14 answers of the order form above, "Express" included, because it looks up the words of a choice.
+
+A script that stops at the damaged file, or leaves it out without a word, is worse than the retyping it replaces.
+
 ## Run it
 
 ```
@@ -66,6 +97,9 @@ python run.py      # reads them, writes results.json
 python run.py another-form.pdf
 python check.py another-form.pdf
 python join.py     # joins three forms in eight ways, writes joined.json
+node make-folder.mjs        # makes the folder of forms
+python to_table.py folder answers.xlsx
+python measure_table.py     # needs LibreOffice, writes table.json
 ```
 
 ## Limits
@@ -73,6 +107,7 @@ python join.py     # joins three forms in eight ways, writes joined.json
 - One made-up form and one real one. Forms from other programs can hold surprises that are not here.
 - No forms that live only in XFA (made with Adobe LiveCycle, shown as "Please wait" in many programs), no signatures, no passwords.
 - Joined forms: three small ones with the same fields. Not tested: Acrobat, pdftk, qpdf on its own, and forms with different fields.
+- The spreadsheets were opened in LibreOffice, not in Excel. How many answers change depends on what people type: these were picked because spreadsheets are known to change them.
 - `check.py` compares text fields and drop-down lists, not ticks and choices.
 
 AI tools helped me write the code and this text. The code is under the MIT License.
