@@ -98,9 +98,12 @@ The other direction: seven libraries fill an empty form with eight answers, and 
 | fillpdf | 8, and 0 in the pdf-lib form, without an error | 8, 3, 8 | nothing saved |
 | pypdf | 8 | 8, 8, 8 | 8, 8, 8 |
 | PyMuPDF | 8 | 8, 8, 8 | 8, 8, 8 |
-| PyPDFForm | 8 | 8, 8, 3 | stops at the tick box |
-| pikepdf, `DefaultAppearanceStreamGenerator` | 8 | 8, 8, 8, but "Zo? Tom?s" for Zoë Tomás | stops at the tick box |
+| PyPDFForm | 8 | 8, 8, 3 | 8, 8, 3 |
+| PyPDFForm, `need_appearances=True` | 8 | 8, 8, 8 | 8, 8, 8 |
+| pikepdf, `ExtendedAppearanceStreamGenerator` | 8 | 8, 8, 8, but "Zo? Tom?s" for Zoë Tomás | stops at the notes, without the notes at the tick box |
 | pdf-lib | 8 | 8, 8, 8 | 8, 8, 8 |
+
+PyPDFForm takes the tick box of pdf-lib for a choice with one option, so there it wants `0` and not `True`. With its `DefaultAppearanceStreamGenerator` pikepdf writes both lines of the notes into one.
 
 With pdfrw and only the value, the list still shows Pakistan. Saved is Portugal.
 
@@ -120,7 +123,7 @@ node make-folder.mjs        # makes the folder of forms
 python to_table.py folder answers.xlsx
 python measure_table.py     # needs LibreOffice, writes table.json
 node empty.mjs              # makes the empty form
-python fill.py              # fills it in eight ways, writes filled.json and pictures
+python fill.py              # fills it in nine ways, writes filled.json and pictures
 ```
 
 ## Limits
