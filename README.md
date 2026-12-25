@@ -109,7 +109,7 @@ With pdfrw and only the value, the list still shows Pakistan. Saved is Portugal.
 
 `python fill.py "Łukasz Żółć"` tries another name. pypdf and PyMuPDF show it right in all three readers. pdf-lib stops, because its standard font has no Ł. With `NeedAppearances` pdf.js draws wrong letters.
 
-The short way with pypdf is in [example](example): `fill_one.py` fills one form, `fill_list.py` one for each row of `people.csv`. `flatten_one.py` makes the filled form flat with pypdfium2, `flatten_pymupdf.py` does it with PyMuPDF. `needs_ocr.py` says for each page of a file if it needs OCR.
+The short way with pypdf is in [example](example): `fill_one.py` fills one form, `fill_list.py` one for each row of `people.csv`. `flatten_one.py` makes the filled form flat with pypdfium2, `flatten_pymupdf.py` does it with PyMuPDF. `needs_ocr.py` says for each page in a folder of PDFs if it needs OCR.
 
 ## A filled form made flat
 
@@ -140,7 +140,7 @@ Before a program can read a PDF it has to know if the words are in the file at a
 | text covers less than 1 % of the page (PyMuPDF) | 3 | 21 |
 | there are under 100 letters and a picture (pypdfium2) | 3 | 8 |
 
-pdfplumber 0.11 gives an empty string for a page without text and never `None`.
+The check with `None` was right when people wrote it down. Since version 0.6.0 pdfplumber gives an empty string for a page without text.
 
 The labels in `real.json` come from a language model that looked at each page and did not see the answers of the checks. The files are not copied here, `real.json` names them. I tuned the last check on the first two sources, so its numbers there flatter it.
 
